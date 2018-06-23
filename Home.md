@@ -20,6 +20,16 @@ Celui fait apparaître toutes les roms de la série "Outrun".
 La liste a été créée en fonction des roms existants sur votre recalbox. 
 Gamelistpower permet de réaliser des recherches, de mettre à jour le contenu du dossier /recalbox/share/roms/collections et son fichier gamelist.xml
 
-# Commment l'installer ?
+# Comment l'installer ?
+Ouvrir une session ssh et tapez les commandes suivantes :<br>
+mount -o remount,rw /<br>
+cd /recalbox/share<br>
+wget https://github.com/nordicpower/gamelistpower/archive/master.tar.gz<br>
+tar xzvf master.tar.gz<br>
+cp -r /recalbox/share/gamelistpower-master /recalbox/scripts/gamelistpower<br>
+chmod 777 *.sh<br>
+./install.sh<br>
+<br>
+<br>
 
 # Comment faire ses propres séries ?
