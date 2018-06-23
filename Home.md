@@ -17,7 +17,7 @@ Zoom du dossier outrun
 ![](https://raw.githubusercontent.com/nordicpower/gamelistpower/master/screenshots/Outrun-inside.png)
 Celui fait apparaître toutes les roms de la série "Outrun".
 
-La liste a été créée en fonction des roms existants sur votre recalbox. 
+La liste a été créée en fonction des **roms existants sur votre recalbox** _(elles ne sont pas fournies !!)_. 
 Gamelistpower permet de réaliser des recherches, de mettre à jour le contenu du dossier /recalbox/share/roms/collections et son fichier gamelist.xml
 
 # Comment l'installer ?
