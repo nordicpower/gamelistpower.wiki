@@ -30,7 +30,6 @@ cp -r /recalbox/share/gamelistpower-master /recalbox/scripts/gamelistpower<br>
 chmod 777 *.sh<br>
 ./install.sh<br>
 <br>
-<br>
 
 # Comment faire ses propres séries ?
 Les séries de roms sont configurées dans le fichier /recalbox/scripts/gamelistpower/rules_gensh.xml au format XML
