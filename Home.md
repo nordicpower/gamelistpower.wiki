@@ -8,7 +8,7 @@ Vous aimeriez regrouper toutes vos roms par rapport à une licence de jeux (Outr
 
 Gamelistpower vous propose une solution pour gérer vos jeux multi-plateformes à travers des dossiers !!
 
-# Comment cela fonctionne ?
+[HowIsWork]# Comment cela fonctionne ?
 Après installation de GamelistPower, vous aurez une nouvelle entrée **favorites** sous Recalbox. Elle possède des sous-dossiers (GIANA, MARIO, PANG, TETRIS...)
 
 Présentation des dossiers : Chaque dossier possède sa propre image
