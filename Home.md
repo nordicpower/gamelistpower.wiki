@@ -33,3 +33,22 @@ chmod 777 *.sh<br>
 <br>
 
 # Comment faire ses propres séries ?
+Les séries de roms sont configurées dans le fichier /recalbox/scripts/gamelistpower/rules_gensh.xml au format XML
+Voici la 1ière configuration pour outrun
+`<rule>`<br>
+`    <name>outrun1</name>`<br>
+`    <searchAttribute>name</searchAttribute>`<br>
+`    <searchValue>outrun</searchValue>`<br>
+`    <destination>/recalbox/share/roms/collections/outrun</destination>`<br>
+`</rule>`<br>
+Signification des balises:<br>
+<name>=nom de la règle<br>
+<searchAttribute>=nom de l'attribut utilisé pour la recherche dans les fichiers gamelist.xml<br>
+<searchValue>=**valeur recherchée**<br>
+<destination>=dossier destination pour la rom<br>
+
+Modifier le fichier rules_gensh.xml avec les règles souhaitées et relancer le fichier "Z-Refresh" dans le menu FAVORITES (à la fin de la liste, cf 1ière copie d'écran). Attention la recalbox sera relancée
+
+# FAQ
+Je souhaite supprimer une rom dans ce menu ? 
+=> Bouton droit sur la rom, bouton select, éditer les données du jeu et supprimer le jeu
