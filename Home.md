@@ -46,7 +46,7 @@ Signification des balises:<br>
 <searchValue>=**valeur recherchée**<br>
 <destination>=dossier destination pour la rom<br>
 
-Modifier le fichier rules_gensh.xml avec les règles souhaitées et relancer le fichier "Z-Refresh" dans le menu FAVORITES (à la fin de la liste, cf 1ière copie d'écran). Attention la recalbox sera relancée
+Modifier le fichier rules_gensh.xml avec les règles souhaitées et relancer le fichier "Z-Refresh" dans le menu FAVORITES (à la fin de la liste, cf 1ière copie d'écran). Attention la recalbox sera relancée à la fin de la recherhche
 
 # FAQ
 Je souhaite supprimer une rom dans ce menu ? 
