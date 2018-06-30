@@ -27,6 +27,7 @@ cd /recalbox/share<br>
 wget https://github.com/nordicpower/gamelistpower/archive/master.tar.gz<br>
 tar xzvf master.tar.gz<br>
 cp -r /recalbox/share/gamelistpower-master /recalbox/scripts/gamelistpower<br>
+cd /recalbox/scripts/gamelistpower<br>
 chmod 777 *.sh<br>
 ./install.sh<br>
 <br>
