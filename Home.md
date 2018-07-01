@@ -54,3 +54,5 @@ Modifier le fichier rules_gensh.xml avec les règles souhaitées et relancer le 
 # FAQ
 Je souhaite supprimer une rom dans ce menu ? 
 => Bouton droit sur la rom, bouton select, éditer les données du jeu et supprimer le jeu
+Le script supporte-t-il les options NETPLAY de RECALBOX 18.06.27 ?
+=> La version 0.9.01 ne supporte pas les options NETPLAY, prochaine version à venir
