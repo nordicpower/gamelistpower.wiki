@@ -11,7 +11,7 @@ Gamelistpower vous propose une solution pour gérer vos jeux multi-plateformes �
 # Comment cela fonctionne ?
 Après installation de GamelistPower, vous aurez une nouvelle entrée **favorites** sous Recalbox. Elle possède des sous-dossiers (GIANA, MARIO, PANG, TETRIS...)
 
-Présentation des dossiers : Chaque dossier possède sa propre image
+Présentation des dossiers : Chaque dossier possède sa propre image (Recalbox 18.04.20)
 ![](https://raw.githubusercontent.com/nordicpower/gamelistpower/master/screenshots/Outrun-folder.png)
 Zoom du dossier outrun
 ![](https://raw.githubusercontent.com/nordicpower/gamelistpower/master/screenshots/Outrun-inside.png)
