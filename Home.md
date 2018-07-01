@@ -13,7 +13,9 @@ Après installation de GamelistPower, vous aurez une nouvelle entrée **favorite
 
 Présentation des dossiers : Chaque dossier possède sa propre image (Recalbox 18.04.20)
 ![](https://raw.githubusercontent.com/nordicpower/gamelistpower/master/screenshots/Outrun-folder.png)
-Zoom du dossier outrun
+Depuis RecalBox 18.06.27, les 9 premières images des jeux du dossier apparaissent 
+![](https://raw.githubusercontent.com/nordicpower/gamelistpower/master/screenshots/Outrun-folder-RECALBOX-18.06.27.png)
+A l'intérieur du dossier outrun
 ![](https://raw.githubusercontent.com/nordicpower/gamelistpower/master/screenshots/Outrun-inside.png)
 Celui fait apparaître toutes les roms de la série "Outrun".
 
