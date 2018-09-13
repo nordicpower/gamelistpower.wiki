@@ -6,5 +6,5 @@
 -[FAQ](https://github.com/nordicpower/gamelistpower/wiki#faq)<BR>
 <BR>
 **Sommaire Outils Gamelist.xml**<BR>
--[checkpy : tester et extraire](https://github.com/nordicpower/gamelistpower/wiki/gamelist_check.py)<BR>
--[checkpy : trier](https://github.com/nordicpower/gamelistpower/wiki/gamelist_sort.py)<BR>
+-[gamelist_check.py : tester et extraire](https://github.com/nordicpower/gamelistpower/wiki/gamelist_check.py)<BR>
+-[gamelist_sort.py : trier](https://github.com/nordicpower/gamelistpower/wiki/gamelist_sort.py)<BR>
