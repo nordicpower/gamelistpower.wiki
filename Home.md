@@ -1,4 +1,4 @@
-# Création d'un plateforme collections
+# Création d'une plateforme collections
 
 Vous utilisez de nombreuses roms dans votre recalbox ?
 
