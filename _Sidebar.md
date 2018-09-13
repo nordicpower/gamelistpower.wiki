@@ -6,4 +6,4 @@
 -[FAQ](https://github.com/nordicpower/gamelistpower/wiki#faq)<BR>
 <BR>
 **Sommaire Outils Gamelist.xml**<BR>
--[checkpy : tester et extraire](https://github.com/nordicpower/gamelistpower/wiki/Outils-de-travail-Gamelist.xml#script-gamelist_checkpy--tester-le-fichier-et-extraire-des-donn%C3%A9es)<BR>
+-[checkpy : tester et extraire](https://github.com/nordicpower/gamelistpower/wiki/gamelist_check.py)<BR>
