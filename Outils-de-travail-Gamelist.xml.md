@@ -88,3 +88,19 @@ python gamelist_check.py count /recalbox/share/roms/megadrive/gamelist.xml --att
 `EC6CD5F0                                :   2`<br>
 `...`<br>
 _il existe 3 jeux avec le hash 3B3231ED_
+
+## list_hash_multiple : identifier les zips contenant plusieurs fichiers
+Les roms des jeux peuvent être fournis avec un format zip contenant un ou plusieurs fichiers. Parfois, il arrive que ces fichiers contiennent plusieurs roms, une seule est lancée par recalbox. Généralement il s'agit de version beta ou étrangère par rapport à la version lancée par défaut. La fonction netplay utilise des hash pour identifier les jeux sur le réseau. Si un fichier contient plusieurs roms, il apparaîtra de la manière suivante dans le fichier gamelist.xml.<br>
+`<game id="" source="nordicpower.fr">`<br>
+`    <path>./Addams Family.zip</path>`<br>
+`    <name>ADDAMS FAMILY</name>`<br>
+`    <desc>THE ADDAMS FAMILY...</desc>`<br>
+`    <image>./images/Addams Family-image.jpg</image>`<br>
+`    <releasedate>1993</releasedate>`<br>
+`    <developer>FLYING EDGE</developer>`<br>
+`    <publisher>OCEAN</publisher>`<br>
+`    <genre>PLATEFORME</genre>`<br>
+`    <hash>71F58614 2803A5CA</hash>`<br>
+`</game>`<br><br>
+_Ce jeu contient deux roms...Il est possible de créer deux zip au lieu d'un seul pour accéder aux deux jeux_<br>
+_Nota : les fichiers avec une extension ics ne sont pas une rom mais un patch qui modifie le contenu de la rom dans la mémoire de l'émulateur_
