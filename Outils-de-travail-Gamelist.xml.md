@@ -62,17 +62,29 @@ Exemple : python gamelist_check.py list_single /recalbox/share/roms/megadrive/ga
 `EUROPE`<br>
 `FRANCE`<br>
 `JAPON`<br>
-`USA`<br><br>
+`USA`<br>
+`...`<br><br>
 Très pratique pour vérifier s'il n'y a pas d'erreur de saisie...
 
 ## count : afficher le nombre d’occurrence d'une valeur dans un attribut 
-Permet d'afficher avec un tri alphabétique l'ensemble des valeurs uniques d'un attribut (= Sans doublons). Par exemple, je peux lister toutes les régions
+Permet d'afficher un comptage des valeurs (de la + grande à la + faible) de l'ensemble des valeurs uniques d'un attribut. Par exemple, je peux compter toutes les régions
 Exemple : python gamelist_check.py count /recalbox/share/roms/megadrive/gamelist.xml --attribut region<br>
 `USA                                     : 283`<br>
 `USA, EUROPE                             : 266`<br>
 `EUROPE                                  : 257`<br>
 `JAPON                                   :  70`<br>
+`...`<br>
 
 Cela permet aussi de rechercher s'il existe des noms de roms en double avec cette commande:<br>
 python gamelist_check.py count /recalbox/share/roms/megadrive/gamelist.xml --attribut name<br>
+`ADDAMS FAMILY : 2`<br>
+`3 NINJAS KICK BACK : 1`<br>
+`...`<br>
+_il existe deux jeux avec le nom ADDAMS FAMILY_
 
+mais également par les valeurs de hash
+python gamelist_check.py count /recalbox/share/roms/megadrive/gamelist.xml --attribut hash<br>
+`3B3231ED                                :   3`<br>
+`EC6CD5F0                                :   2`<br>
+`...`<br>
+_il existe 3 jeux avec le hash 3B3231ED_
