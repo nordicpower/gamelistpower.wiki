@@ -6,13 +6,13 @@ Ceux-ci sont accessibles uniquement en ligne de commande en SSH après avoir ins
 
 # script gamelist_check.py : tester le fichier et extraire des données
 
-usage: gamelist_check.py [-h] [--attribute ATTRIBUTE]                        {load,empty,list,list_single,count,list_hash_multiple,list_favorite,list_hidden} file<br>
+usage: gamelist_check.py [-h] [--attribute ATTRIBUTE]                        {load,empty,list,list_single,count,list_hash_multiple,list_favorite,list_hidden} file<br><br>
 exemple: python gamelist_check.py empty /recalbox/share/roms/megadrive/gamelist.xml --attribut hash 
 
 c'est un peu barbare... on va faire des exemples pour expliquer tout cela...
 
 ## load : test de chargement d'un fichier XML
-ce mode permet de vérifier si le fichier est valide au sens XML, à savoir par exemple si une balise ouvrante `<desc>` est bien accompagnée par une balise fermante `</desc>`<br><br>
+Ce mode "load" permet de vérifier si le fichier est valide au sens XML, à savoir par exemple si une balise ouvrante `<desc>` est bien accompagnée par une balise fermante `</desc>`<br><br>
 exemple : python gamelist_check.py load /recalbox/share/roms/megadrive/gamelist.xml<br>
 `charset:utf-8`<br>
 `file loading OK`<br><br>
@@ -27,3 +27,42 @@ J'obtiens alors ce message d'erreur: <br>
 `Conseil : vérifier la ligne ou les précédents avec les ouvertures (<) ou fermetures de tag (>)`<br>
 `Ligne en erreur :   </game>`<br><br>
 Il devient possible simplement de retrouver l'erreur et de corriger...
+
+## empty : recherche des balises vides
+Ce mode "empty" permet de rechercher des jeux qui contiennent des balises vides, l'attribut vide à rechercher est défini à la fin de la commande --attribut nom_de_l'attribut <br><br>
+exemple : python gamelist_check.py empty /recalbox/share/roms/megadrive/gamelist.xml --attribut region<br>
+`game ADDAMS FAMILY without region`<br>
+`game ALADDIN 2 without region`<br><br>
+
+Si on ouvre le fichier gamelist.xlm dans un éditeur de texte, on peut constater que la balise `<region>` n'est pas visible dans la définition du jeu:<br>
+`<game id="" source="nordicpower.fr">`<br>
+`    <path>./Addams Family.zip</path>`<br>
+`    <name>ADDAMS FAMILY</name>`<br>
+`    <desc>THE ADDAMS FAMILY...</desc>`<br>
+`    <image>./images/Addams Family-image.jpg</image>`<br>
+`    <releasedate>1993</releasedate>`<br>
+`    <developer>FLYING EDGE</developer>`<br>
+`    <publisher>OCEAN</publisher>`<br>
+`    <genre>PLATEFORME</genre>`<br>
+`</game>`<br><br>
+
+Très pratique pour savoir quelles données sont manquantes...
+
+## list : lister l'ensemble des valeurs d'un attribut
+Permet d'afficher avec un tri alphabétique l'ensemble des valeurs d'un attribut. Par exemple, je peux lister tous les noms de jeu.
+Exemple : python gamelist_check.py list /recalbox/share/roms/megadrive/gamelist.xml --attribut name<br>
+`3 NINJAS KICK BACK`<br>
+`6-PAK`<br>
+`688 ATTACK SUB`<br>
+`...`<br><br>
+
+## list_single : lister l'ensemble des valeurs uniques d'un attribut
+Permet d'afficher avec un tri alphabétique l'ensemble des valeurs uniques d'un attribut (= Sans doublons). Par exemple, je peux lister toutes les régions
+Exemple : python gamelist_check.py list_single /recalbox/share/roms/megadrive/gamelist.xml --attribut region<br>
+`EUROPE`<br>
+`FRANCE`<br>
+`JAPON`<br>
+`USA`<br>
+`...`<br><br>
+
+Très pratique pour vérifier s'il n'y a pas d'erreur de saisie...
