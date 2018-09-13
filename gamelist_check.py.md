@@ -102,5 +102,24 @@ Les roms des jeux peuvent être fournis avec un format zip contenant un ou plusi
 `    <genre>PLATEFORME</genre>`<br>
 `    <hash>71F58614 2803A5CA</hash>`<br>
 `</game>`<br><br>
-_Ce jeu contient deux roms...Il est possible de créer deux zip au lieu d'un seul pour accéder aux deux jeux_<br>
-_Nota : les fichiers avec une extension ics ne sont pas une rom mais un patch qui modifie le contenu de la rom dans la mémoire de l'émulateur_
+_Ce jeu contient deux roms...Il est possible de créer deux zip au lieu d'un seul pour accéder aux deux jeux._<br>
+_**Nota** : les fichiers avec une extension ics ne sont pas une rom mais un patch qui modifie le contenu de la rom dans la mémoire de l'émulateur_
+
+exemple : python gamelist_check.py list_hash_multiple /recalbox/share/roms/megadrive/gamelist.xml<br>
+`game ADDAMS FAMILY with multiple files`<br>
+`game BLASTER MASTER 2 with multiple files`<br><br>
+
+## list_favorite : lister le nom des roms en favori
+Tout est dans le titre... Cela correspond à cette balise '<favorite>yes</favorite>'
+exemple : python gamelist_check.py list_favorite /recalbox/share/roms/megadrive/gamelist.xml<br>
+`AIR BUSTER: TROUBLE SPECIALTY RAID UNIT [JAPON]`<br>
+`ALADDIN 1 [FRANCE]`<br><br>
+`...`<br>
+
+## list_favorite : lister le nom des roms en favori
+Tout est dans le titre... Cela correspond à cette balise '<hidden>yes</hidden>'
+exemple : python gamelist_check.py list_favorite /recalbox/share/roms/megadrive/gamelist.xml<br>
+`AFTER BURNER II [JAPON]`<br>
+`...`<br>
+
+
