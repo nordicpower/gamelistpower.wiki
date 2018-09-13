@@ -57,12 +57,22 @@ Exemple : python gamelist_check.py list /recalbox/share/roms/megadrive/gamelist.
 `...`<br><br>
 
 ## list_single : lister l'ensemble des valeurs uniques d'un attribut
-Permet d'afficher avec un tri alphabétique l'ensemble des valeurs uniques d'un attribut (= Sans doublons). Par exemple, je peux lister toutes les régions
+Permet d'afficher avec un tri alphabétique l'ensemble des valeurs uniques d'un attribut. Par exemple, je peux lister tous les régions de jeu.
 Exemple : python gamelist_check.py list_single /recalbox/share/roms/megadrive/gamelist.xml --attribut region<br>
 `EUROPE`<br>
 `FRANCE`<br>
 `JAPON`<br>
-`USA`<br>
-`...`<br><br>
-
+`USA`<br><br>
 Très pratique pour vérifier s'il n'y a pas d'erreur de saisie...
+
+## count : afficher le nombre d’occurrence d'une valeur dans un attribut 
+Permet d'afficher avec un tri alphabétique l'ensemble des valeurs uniques d'un attribut (= Sans doublons). Par exemple, je peux lister toutes les régions
+Exemple : python gamelist_check.py count /recalbox/share/roms/megadrive/gamelist.xml --attribut region<br>
+`USA                                     : 283`<br>
+`USA, EUROPE                             : 266`<br>
+`EUROPE                                  : 257`<br>
+`JAPON                                   :  70`<br>
+
+Cela permet aussi de rechercher s'il existe des noms de roms en double avec cette commande:<br>
+python gamelist_check.py count /recalbox/share/roms/megadrive/gamelist.xml --attribut name<br>
+
