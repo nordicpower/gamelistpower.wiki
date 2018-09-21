@@ -9,7 +9,7 @@ Ceux-ci sont accessibles uniquement en ligne de commande en SSH après avoir ins
 usage: gamelist_diff.py [-h] [--verbose] {diff_xml,diff_txt} file_source file_destination<br><br>
 exemple : python gamelist_diff.py diff_xml /recalbox/share/roms/megadrive/gamelist.xml /recalbox/share/roms/megadrive/gamelist_test.xml
 
-Ce script permet d'identifier les jeux présents dans un fichier et absent d'un second. Le résultat peut être sous forme de liste des titres soit sous la forme d'un fichier gamelist
+Ce script permet d'identifier les jeux présents dans un fichier et absent d'un second. Le résultat peut être sous forme de liste des titres soit sous la forme d'un fichier gamelist. La recherche est effectuée par ordre de priorité : le hash, le path et le nom du jeux.
 
 ## diff_txt
 Ce mode permet juste de lister les éléments présents dans le 1ier fichier et pas de le 2ième
