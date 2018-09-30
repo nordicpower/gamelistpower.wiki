@@ -18,7 +18,7 @@ usage: gamelist_favori.py [-h] [--verbose] [--playinfo] [--hidden]
 ## export
 Cette option permet d'exporter les jeux avec une information favori vers le dossier //recalbox/share/roms/gamelistexport.xml
 
-Exemple de fichiers:<br>
+Extrait d'un fichier:<br>
 `<?xml version="1.0" ?>`<br>
 `<gameListExport last_update_date="20180928T060223" source="nordicpower.fr">`<br>
 `<gameExport>`<br>
